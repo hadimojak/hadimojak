@@ -113,19 +113,23 @@ A lightweight Content Management System built with Node.js.
 
 
 
-## 📊 GitHub Statistics
+## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://ghstats.dev/api/card?username=hadimojak&theme=midnight" alt="GitHub Stats" />
+  <img src="https://raw.githubusercontent.com/hadimojak/hadimojak/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
 </p>
 
 <p align="center">
-  <img src="https://ghstats.dev/api/langs?username=hadimojak&theme=midnight&layout=compact" alt="Top Languages" />
+  <img src="https://img.shields.io/github/followers/hadimojak?style=for-the-badge&logo=github&label=Followers" />
+  <img src="https://img.shields.io/github/stars/hadimojak?style=for-the-badge&logo=github&label=Stars" />
 </p>
 
 <p align="center">
-  <img src="https://ghstats.dev/api/sparkline?username=hadimojak&days=30&width=800&height=200" alt="GitHub Activity" />
+  <a href="https://github.com/hadimojak?tab=repositories">
+    <img src="https://img.shields.io/badge/View-Public%20Repositories-181717?style=for-the-badge&logo=github" />
+  </a>
 </p>
+
 
 
 ---
