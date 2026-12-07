@@ -111,16 +111,28 @@ A lightweight Content Management System built with Node.js.
 
 ---
 
+
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img     src="[https://github-readme-stats.vercel.app/api?username=hadimojak&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=hadimojak\&show_icons=true\&theme=github_dark\&hide_border=true)"     alt="Hadi's GitHub Stats"   /> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=hadimojak&show_icons=true&theme=github_dark&hide_border=true)
 
-\<p align="center">   \<img     src="[https://github-readme-stats.vercel.app/api/top-langs/?username=hadimojak&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=hadimojak\&layout=compact\&theme=github_dark\&hide_border=true)"     alt="Top Languages"   /> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hadimojak&layout=compact&theme=github_dark&hide_border=true)
 
-\<p align="center">   \<img     src="[https://github-readme-activity-graph.vercel.app/graph?username=hadimojak&theme=github-dark&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=hadimojak\&theme=github-dark\&hide_border=true)"     alt="GitHub Activity Graph"   /> \</p>
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=hadimojak&theme=github-dark&hide_border=true)
+
 
 ---
 
+
 ## 📫 Connect With Me
 
-\<p align="left">   \<a href="[https://www.linkedin.com/in/hadi-arbabi/](https://www.linkedin.com/in/hadi-arbabi/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="[https://t.me/hadimojak](https://t.me/hadimojak)">     \<img src="[https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge\&logo=telegram\&logoColor=white)" alt="Telegram"/>   \</a>   \<a href="mailto\:hadimojak\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a>   \<a href="[https://github.com/hadimojak](https://github.com/hadimojak)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="[https://www.npmjs.com/\~hadimojak](https://www.npmjs.com/~hadimojak)">     \<img src="[https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white](https://img.shields.io/badge/npm-CB3837?style=for-the-badge\&logo=npm\&logoColor=white)" alt="npm"/>   \</a> \</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hadi-arbabi/)
+
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/hadimojak)
+
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hadimojak@gmail.com)
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hadimojak)
+
+[![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/~hadimojak)
+
