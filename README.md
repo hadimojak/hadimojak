@@ -111,18 +111,28 @@ A lightweight Content Management System built with Node.js.
 
 ---
 
-
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=hadimojak&show_icons=true&theme=github_dark&bg_color=0D1117&title_color=58A6FF&icon_color=79C0FF&text_color=C9D1D9&hide_border=true" alt="GitHub Stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hadimojak&layout=compact&theme=github_dark&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&hide_border=true" alt="Top Languages" />
+  <img
+    width="49%"
+    src="https://github-stats-extended.vercel.app/api?username=hadimojak&show_icons=true&theme=github_dark&bg_color=0D1117&title_color=58A6FF&icon_color=79C0FF&text_color=C9D1D9&hide_border=true"
+    alt="GitHub Stats"
+  />
+  <img
+    width="49%"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=hadimojak&layout=compact&theme=github_dark&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&hide_border=true"
+    alt="Top Languages"
+  />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=hadimojak&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=79C0FF&area=true&hide_border=true" alt="GitHub Activity Graph" />
+  <img
+    width="100%"
+    src="./assets/activity-graph.svg"
+    alt="GitHub Activity Graph"
+  />
 </p>
-
 
 ---
 
