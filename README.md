@@ -112,13 +112,20 @@ A lightweight Content Management System built with Node.js.
 ---
 
 
+
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=hadimojak&show_icons=true&theme=github_dark&hide_border=true)
+<p align="center">
+  <img src="https://ghstats.dev/api/card?username=hadimojak&theme=midnight" alt="GitHub Stats" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hadimojak&layout=compact&theme=github_dark&hide_border=true)
+<p align="center">
+  <img src="https://ghstats.dev/api/langs?username=hadimojak&theme=midnight&layout=compact" alt="Top Languages" />
+</p>
 
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=hadimojak&theme=github-dark&hide_border=true)
+<p align="center">
+  <img src="https://ghstats.dev/api/sparkline?username=hadimojak&days=30&width=800&height=200" alt="GitHub Activity" />
+</p>
 
 
 ---
