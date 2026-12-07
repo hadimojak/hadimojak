@@ -112,25 +112,33 @@ A lightweight Content Management System built with Node.js.
 ---
 
 
-
-## 📊 GitHub Activity
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hadimojak/hadimojak/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=hadimojak&show_icons=true&theme=github_dark&bg_color=0D1117&title_color=58A6FF&icon_color=79C0FF&text_color=C9D1D9&hide_border=true" alt="GitHub Stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hadimojak&layout=compact&theme=github_dark&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/hadimojak?style=for-the-badge&logo=github&label=Followers" />
-  <img src="https://img.shields.io/github/stars/hadimojak?style=for-the-badge&logo=github&label=Stars" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=hadimojak&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=79C0FF&area=true&hide_border=true" alt="GitHub Activity Graph" />
+</p>
+
+
+---
+
+## 🛠 Technologies & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,typescript,javascript,nestjs,express,fastapi,react,python" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/hadimojak?tab=repositories">
-    <img src="https://img.shields.io/badge/View-Public%20Repositories-181717?style=for-the-badge&logo=github" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,redis,kafka,elasticsearch,docker,kubernetes,linux" />
 </p>
 
-
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,githubactions,postman,vscode,nginx" />
+</p>
 
 ---
 
